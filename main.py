@@ -466,11 +466,14 @@ class SMMFrogClient:
 engine = UnfiledCommentEngine()
 client = SMMFrogClient(engine=engine)
 
+JOB_QUEUE: deque[Tuple[str, int, float, float]] = deque()
+
 JOB_STATE: Dict[str, Any] = {
     "running": False,
     "status_label": "Spreman",
     "total_videos": 0,
     "completed_videos": 0,
+    "queued_videos": 0,
     "target_comments": 0,
     "sent_comments": 0,
     "session_total_sent": 0,
@@ -486,12 +489,23 @@ def _now_str() -> str:
     return datetime.now(timezone.utc).strftime("%H:%M:%S UTC")
 
 
-def _run_batch_job(video_urls: List[str], count_per_video: int, min_delay: float, max_delay: float) -> None:
+def _run_queue_worker() -> None:
     try:
-        for idx, url in enumerate(video_urls):
+        while True:
             with JOB_LOCK:
+                if not JOB_QUEUE:
+                    JOB_STATE["running"] = False
+                    JOB_STATE["status_label"] = "Završeno"
+                    JOB_STATE["current_video"] = ""
+                    JOB_STATE["queued_videos"] = 0
+                    return
+                url, count_per_video, min_delay, max_delay = JOB_QUEUE.popleft()
                 JOB_STATE["current_video"] = url
-                JOB_STATE["status_label"] = f"Konvertujem link i šaljem {idx + 1}/{len(video_urls)}..."
+                JOB_STATE["queued_videos"] = len(JOB_QUEUE)
+                JOB_STATE["status_label"] = (
+                    f"Konvertujem link i šaljem "
+                    f"{JOB_STATE['completed_videos'] + 1}/{JOB_STATE['total_videos']}..."
+                )
 
             res = client.send_comments(video_url=url, count=count_per_video, dry_run=False)
             pc_url = res.get("link", url)
@@ -519,23 +533,19 @@ def _run_batch_job(video_urls: List[str], count_per_video: int, min_delay: float
                 JOB_STATE["sent_log"] = JOB_STATE["sent_log"][:300]
                 if err:
                     JOB_STATE["last_error"] = err
+                has_more = len(JOB_QUEUE) > 0
 
-            if idx < len(video_urls) - 1:
+            if has_more:
                 delay = engine.get_safe_delay(min_delay, max_delay)
                 with JOB_LOCK:
                     JOB_STATE["status_label"] = f"Pauza {delay}s prije sljedećeg videa..."
                 time.sleep(delay)
-
-        with JOB_LOCK:
-            JOB_STATE["status_label"] = "Završeno"
-            JOB_STATE["current_video"] = ""
     except Exception as exc:
         with JOB_LOCK:
             JOB_STATE["last_error"] = str(exc)
             JOB_STATE["status_label"] = "Greška"
-    finally:
-        with JOB_LOCK:
             JOB_STATE["running"] = False
+            JOB_STATE["queued_videos"] = len(JOB_QUEUE)
 
 
 DASHBOARD_HTML = """<!doctype html>
@@ -558,7 +568,7 @@ DASHBOARD_HTML = """<!doctype html>
       --red: #ef4444;
       --amber: #f59e0b;
     }
-    * { box-sizing: border-box; }
+- { box-sizing: border-box; }
     body {
       font-family: Inter, system-ui, -apple-system, sans-serif;
       background: var(--bg);
@@ -696,7 +706,7 @@ DASHBOARD_HTML = """<!doctype html>
       </div>
       <div class="progress-wrap"><div id="progress-bar" class="progress-bar"></div></div>
       <div class="btn-row">
-        <button onclick="sendJob()">Pošalji na SMMFrog</button>
+        <button id="send-btn" onclick="sendJob()">Pošalji na SMMFrog</button>
         <button class="sec" onclick="previewJob()">Dry-Run Preview (bez trošenja)</button>
         <button class="sec" onclick="checkBalance()">Provjeri Balans</button>
       </div>
@@ -714,6 +724,8 @@ DASHBOARD_HTML = """<!doctype html>
   </div>
 
   <script>
+    let pollTimer = null;
+
     function getUrls() {
       return document.getElementById('urls').value.split('\\n').map(s => s.trim()).filter(Boolean);
     }
@@ -804,10 +816,15 @@ DASHBOARD_HTML = """<!doctype html>
       });
       const data = await r.json();
       if (data.error) { alert(data.error); return; }
+      document.getElementById('urls').value = '';
       pollStatus();
     }
 
     async function pollStatus() {
+      if (pollTimer) {
+        clearTimeout(pollTimer);
+        pollTimer = null;
+      }
       try {
         const r = await fetch('/status');
         const data = await r.json();
@@ -818,6 +835,7 @@ DASHBOARD_HTML = """<!doctype html>
         document.getElementById('vid-progress').textContent = data.completed_videos + ' / ' + data.total_videos;
         document.getElementById('status-text').textContent = data.status_label || 'Spreman';
         document.getElementById('current-video-label').textContent = data.current_video ? ('Trenutno: ' + data.current_video) : '';
+        document.getElementById('send-btn').textContent = data.running ? 'Dodaj u red za slanje' : 'Pošalji na SMMFrog';
 
         const dot = document.getElementById('status-dot');
         dot.className = 'dot ' + (data.running ? 'busy' : (data.session_total_sent > 0 ? 'live' : ''));
@@ -830,12 +848,12 @@ DASHBOARD_HTML = """<!doctype html>
         }
 
         if (data.running) {
-          setTimeout(pollStatus, 2000);
+          pollTimer = setTimeout(pollStatus, 2000);
         } else {
           checkBalance();
         }
       } catch (e) {
-        setTimeout(pollStatus, 3000);
+        pollTimer = setTimeout(pollStatus, 3000);
       }
     }
 
@@ -896,29 +914,47 @@ def api_send():
     if not urls:
         return jsonify({"error": "Unesi bar jedan TikTok URL"}), 400
 
+    should_start_worker = False
     with JOB_LOCK:
         if JOB_STATE["running"]:
-            return jsonify({"error": "Slanje je već u toku"}), 409
-        JOB_STATE["running"] = True
-        JOB_STATE["status_label"] = "Pokrećem..."
-        JOB_STATE["total_videos"] = len(urls)
-        JOB_STATE["completed_videos"] = 0
-        JOB_STATE["target_comments"] = len(urls) * count
-        JOB_STATE["sent_comments"] = 0
-        JOB_STATE["current_video"] = ""
-        JOB_STATE["results"] = []
-        JOB_STATE["last_error"] = None
+            for u in urls:
+                JOB_QUEUE.append((u, count, min_delay, max_delay))
+            JOB_STATE["total_videos"] += len(urls)
+            JOB_STATE["target_comments"] += len(urls) * count
+            JOB_STATE["queued_videos"] = len(JOB_QUEUE)
+            total_videos = JOB_STATE["total_videos"]
+            target_comments = JOB_STATE["target_comments"]
+            queued_videos = JOB_STATE["queued_videos"]
+        else:
+            JOB_QUEUE.clear()
+            for u in urls:
+                JOB_QUEUE.append((u, count, min_delay, max_delay))
+            JOB_STATE["running"] = True
+            JOB_STATE["status_label"] = "Pokrećem..."
+            JOB_STATE["total_videos"] = len(urls)
+            JOB_STATE["completed_videos"] = 0
+            JOB_STATE["target_comments"] = len(urls) * count
+            JOB_STATE["sent_comments"] = 0
+            JOB_STATE["current_video"] = ""
+            JOB_STATE["results"] = []
+            JOB_STATE["last_error"] = None
+            JOB_STATE["queued_videos"] = len(JOB_QUEUE)
+            total_videos = len(urls)
+            target_comments = len(urls) * count
+            queued_videos = len(JOB_QUEUE)
+            should_start_worker = True
 
-    t = threading.Thread(
-        target=_run_batch_job,
-        args=(urls, count, min_delay, max_delay),
-        daemon=True,
-    )
-    t.start()
+    if should_start_worker:
+        t = threading.Thread(target=_run_queue_worker, daemon=True)
+        t.start()
+
     return jsonify({
-        "started": True,
-        "total_videos": len(urls),
-        "target_comments": len(urls) * count,
+        "started": should_start_worker,
+        "queued": not should_start_worker,
+        "added_videos": len(urls),
+        "total_videos": total_videos,
+        "queued_videos": queued_videos,
+        "target_comments": target_comments,
         "count_per_video": count,
     })
 
