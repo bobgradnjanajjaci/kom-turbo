@@ -155,131 +155,131 @@ class CommentTemplate:
 TEMPLATES: List[CommentTemplate] = [
     CommentTemplate(
         "page_41",
-        "i had to {literally |actually |genuinely |}close {The Unfiled Sessions|the unfiled sessions}{ by Nora|} on page 41 and just sit in silence for {ten minutes|like ten minutes|a solid ten mins|a few minutes} because i realized i've been doing that exact thing my whole {adult life|life}{ without noticing| without even realizing it|}.",
+        "nobody warns you what page 41 of {The Unfiled Sessions|the unfiled sessions} actually {names|reveals}",
     ),
     CommentTemplate(
         "page_41",
-        "page 41 in {The Unfiled Sessions|the unfiled sessions}{ by Nora|} stopped me {mid-sentence|cold|right in my tracks}{ ngl| tbh|}, i never realized how much energy i {waste|spend} explaining myself to people who already made up their minds.",
+        "Most people spend years {explaining|justifying} themselves to someone who already made up their mind. Page 41 of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} breaks down how that {exact loop|pattern} starts.",
     ),
     CommentTemplate(
         "page_41",
-        "if you ever {pick up|read|open} {The Unfiled Sessions|the unfiled sessions}{ by Nora|}, pay attention to page 41 because that one {paragraph|section|page} explains {half the patterns|so many habits|the exact loops} we keep repeating{ for no reason| without thinking|}.",
+        "There is a {breakdown|paragraph} on page 41 of {The Unfiled Sessions|the unfiled sessions} about the moment you start {defending|explaining} your standards to someone who already stopped listening, and once you see it named, you stop walking into it.",
     ),
     CommentTemplate(
         "questions_end",
-        "someone on here mentioned {The Unfiled Sessions|the unfiled sessions} {last month|a few weeks ago|the other day} and i finally {read it|opened it} {last night|this week}, getting to the {17|seventeen} questions at the end felt {weirdly|almost too} personal like {the author|Nora} was reading my journal.",
+        "page 187 of {The Unfiled Sessions|the unfiled sessions} settles what months of {overthinking|guessing} never {will|could}",
     ),
     CommentTemplate(
         "questions_end",
-        "the {17|seventeen} questions at the end of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} {honestly|genuinely|actually} did more for my clarity in {twenty minutes|half an hour} than {months|a whole year|weeks} of overthinking{ ever did|}.",
+        "Question 3 on page 187 of {The Unfiled Sessions|the unfiled sessions} is a {quiet|sharp} {reality check|wake-up call}",
     ),
     CommentTemplate(
         "questions_end",
-        "i {genuinely|really|honestly} wish someone had handed me {The Unfiled Sessions|the unfiled sessions}{ by Nora|} {five|four|three} years ago, the part where she {breaks down|lays out} those {17|twenty} questions saved me from repeating the exact same {cycle|mistake} again.",
+        "Before {investing|giving} another year to mixed signals, look up the {20|twenty} questions on page 187 of {The Unfiled Sessions|the unfiled sessions}{ by Nora|}. One {pause|answer} tells you what months of {excuses|hoping} hid.",
     ),
     CommentTemplate(
         "questions_end",
-        "page 187 of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} with the twenty questions {literally|quietly|calmly} called out every single pattern i've been {brushing off|ignoring|making excuses for}{ this year| lately|}.",
+        "People spend months decoding mixed texts when the {20|twenty} questions on page 187 of {The Unfiled Sessions|the unfiled sessions} reveal where someone actually stands in {ten minutes|one talk}, especially the {third|fourth} one nobody can fake fast.",
     ),
     CommentTemplate(
         "page_27",
-        "my {sister|best friend|coworker|roommate} sent me a screenshot of page 27 from {The Unfiled Sessions|the unfiled sessions}{ by Nora|} and i thought she was being dramatic until i read the rest of the {chapter|section}, now {three of us|both of us} are annotating it together.",
+        "page 27 of {The Unfiled Sessions|the unfiled sessions} changes who gets {access to|a seat in} your {life|peace}",
     ),
     CommentTemplate(
         "page_27",
-        "someone sent me one {quote|paragraph|screenshot} from page 27 of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} and i ended up reading the whole thing in {one sitting|a single night|one evening} because it doesn't sugarcoat anything.",
+        "Read page 27 of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} before giving someone {the benefit of the doubt|another chance} again. It draws the exact {line|border} between {patience|loyalty} and self-abandonment.",
     ),
     CommentTemplate(
         "page_27",
-        "page 27 of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} is the kind of thing you read once, close the {book|pdf|tab}, and immediately rethink {how you handle|who gets access to|how you protect} your time{ and peace|}.",
+        "One {excerpt|paragraph} from page 27 of {The Unfiled Sessions|the unfiled sessions} pinpoints how {quietly|easily} people trade self-respect just to keep the peace—hard to unsee once you read it.",
     ),
     CommentTemplate(
         "drawer_four",
-        "i still haven't {recovered|moved on} from drawer four in {The Unfiled Sessions|the unfiled sessions}{ by Nora|}, had to put my phone down and {take a walk|stare at the wall|sit with that} for a minute after {reading it|finishing that part}.",
+        "Drawer Four in {The Unfiled Sessions|the unfiled sessions} is the part {nobody|almost no one} says {out loud|openly}",
     ),
     CommentTemplate(
         "drawer_four",
-        "the drawer four {section|part|chapter} in {The Unfiled Sessions|the unfiled sessions}{ by Nora|} explains why certain people only {show up|reach out|try harder} when they sense you're finally pulling back.",
+        "Drawer Four in {The Unfiled Sessions|the unfiled sessions}{ by Nora|} explains why someone who stayed {distant|cold} for months suddenly {tries harder|shows up} the exact week you quietly pull back.",
     ),
     CommentTemplate(
         "drawer_four",
-        "everyone talks about the ending of {The Unfiled Sessions|the unfiled sessions} but drawer four was the exact moment i realized i needed to {change my boundaries|stop making excuses for people|set firmer standards}.",
+        "There is a reason Nora's {editor|lawyer} kept Drawer Four out of the first book. Inside {The Unfiled Sessions|the unfiled sessions}, those {private|raw} notes map how quiet detachment starts months before anyone admits out loud that they want out.",
     ),
     CommentTemplate(
         "page_8_rule",
-        "that five second rule on page 8 of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} has been {living rent free in my head|stuck in my head} all week, it completely changes how you {read a room|handle awkward moments|spot mixed signals}.",
+        "the five-second rule on page 8 of {The Unfiled Sessions|the unfiled sessions} is {impossible|hard} to unsee",
     ),
     CommentTemplate(
         "page_8_rule",
-        "once you read page 2 of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} you {genuinely|actually|immediately} start noticing little things in {conversations|everyday interactions} that you used to {brush off|overlook}.",
+        "Page 8 of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} breaks down the gap between a {rehearsed|polished} answer and the first five seconds. Once you {spot that gap|know what to watch}, mixed signals lose their power.",
     ),
     CommentTemplate(
         "page_8_rule",
-        "the five second rule from page 8 of {The Unfiled Sessions|the unfiled sessions} is so {simple|obvious once you see it} it's almost annoying i didn't {notice it|catch on} myself years ago.",
+        "Most people listen to the words instead of the {five-second|first five second} window on page 8 of {The Unfiled Sessions|the unfiled sessions}. That one {distinction|detail} saves months of reading people wrong.",
     ),
     CommentTemplate(
         "audio_walks",
-        "i started listening to the audio version of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} on my {morning walks|evening walks|daily walks} and it's {honestly|genuinely} wild how differently you handle conversations once you hear those patterns explained out loud.",
+        "hearing {The Unfiled Sessions|the unfiled sessions} on audio makes {those blind spots|old patterns} click {way too fast|instantly}",
     ),
     CommentTemplate(
         "audio_walks",
-        "listening to {The Unfiled Sessions|the unfiled sessions}{ by Nora|} on my {commute|drive to work|morning walk} completely changed my {mood|headspace} this week, i catch myself pausing before reacting to {things that used to drain me|petty nonsense|mixed signals}.",
+        "Hearing the {case notes|patterns} in the audio version of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} spoken out loud hits differently—you start catching {silent pullbacks|subtle shifts} before they drag on for months.",
     ),
     CommentTemplate(
         "audio_walks",
-        "i keep going back to my {notes|highlights} from {The Unfiled Sessions|the unfiled sessions}{ by Nora|} whenever i feel myself slipping back into old habits and it snaps me right back into {focus|clarity}.",
+        "The audio edition of {The Unfiled Sessions|the unfiled sessions} is the kind of thing you play on a {walk|commute} and realize half your {relationship doubts|gut feelings} were actually {data|signals} you kept brushing off.",
     ),
     CommentTemplate(
         "quiet_author",
-        "it still blows my mind that Nora wrote {The Unfiled Sessions|the unfiled sessions}, never did a single {interview|podcast} or book tour, and somehow it explains human behavior better than {every bestseller|most psychology books} on my shelf.",
+        "page 2 of {The Unfiled Sessions|the unfiled sessions} explains why these {notes|sessions} stayed {private|unreleased} for years",
     ),
     CommentTemplate(
         "quiet_author",
-        "the fact that Nora {put out|released} {The Unfiled Sessions|the unfiled sessions} with zero {press|promo} or book tour and it's still spreading purely by word of mouth tells you everything about how {accurate|spot-on} it is.",
+        "Nora did zero {interviews|podcasts} or book tours for {The Unfiled Sessions|the unfiled sessions}, yet 15 years of {private case notes|clinical relationship notes} are circulating because they name what standard dating advice skips.",
     ),
     CommentTemplate(
         "quiet_author",
-        "more people need to {read|talk about} {The Unfiled Sessions|the unfiled sessions} because the way Nora {breaks down|explains} everyday behavior without any fluff is {unreal|refreshing}.",
+        "What makes {The Unfiled Sessions|the unfiled sessions} stick is that it reads like 15 years of {private case notes|clinical notes}, not self-help. Nora never did {interviews|publicity}, and page 2 explains why the sharpest {sections|notes} were cut from book one.",
     ),
     CommentTemplate(
         "skeptic",
-        "i'm usually {super|pretty} skeptical of books people hype up on here, so i went into {The Unfiled Sessions|the unfiled sessions}{ by Nora|} expecting {basic|generic} advice and now i'm halfway through rethinking half the decisions i made this year.",
+        "thought {The Unfiled Sessions|the unfiled sessions} was {internet|tiktok} hype until {File 014|page 8} hit {way too close|dead on}",
     ),
     CommentTemplate(
         "skeptic",
-        "took me {forever|weeks} to finally read {The Unfiled Sessions|the unfiled sessions}{ by Nora|} because i thought it was just {internet|tiktok} hype, now i'm {genuinely|lowkey} annoyed i didn't open it {months ago|sooner}.",
+        "Expected {The Unfiled Sessions|the unfiled sessions} to be recycled {dating|relationship} advice. Then the note on telling {genuine overwhelm|stress} apart from {quiet detachment|an early exit} dismantled every past excuse.",
     ),
     CommentTemplate(
         "skeptic",
-        "went into {The Unfiled Sessions|the unfiled sessions} thinking i already knew all this {behavior|communication} stuff and {by chapter three|twenty pages in|halfway through} i realized i was fooling myself.",
+        "If you usually scroll past books in comments, check File 014 in {The Unfiled Sessions|the unfiled sessions} first. It maps four quiet stages of {emotional detachment|pulling away} that stay {polite|calm} on the surface while someone is already gone.",
     ),
     CommentTemplate(
         "late_night",
-        "started reading {The Unfiled Sessions|the unfiled sessions}{ by Nora|} at {11pm|midnight} thinking i'd do {two chapters|ten pages} and ended up highlighting half the book until {3am|2am}, the part about why we over-explain ourselves hit way too close.",
+        "File 014 in {The Unfiled Sessions|the unfiled sessions} explains why {Stage 3|the third stage} hits at {2am|2 AM}",
     ),
     CommentTemplate(
         "late_night",
-        "{The Unfiled Sessions|the unfiled sessions}{ by Nora|} is one of those books you open for {five minutes|one chapter} before bed and suddenly it's {2am|3am} and you're writing notes in your phone.",
+        "Most people do not get blindsided because there were no signs. File 014 in {The Unfiled Sessions|the unfiled sessions} shows the {early stages|quiet shifts} that still look {completely polite|normal} right before someone detaches.",
     ),
     CommentTemplate(
         "late_night",
-        "opened {The Unfiled Sessions|the unfiled sessions} on my {laptop|phone|ipad} just to skim the first few pages and ended up finishing {almost the whole thing|the entire book} before {sunrise|going to sleep}.",
+        "Opening {The Unfiled Sessions|the unfiled sessions}{ by Nora|} late at night ruins your sleep—once you read why someone stays {polite|present} after detaching, you start replaying {everything|old conversations}.",
     ),
     CommentTemplate(
         "calm_clarity",
-        "once you read {The Unfiled Sessions|the unfiled sessions}{ by Nora|} you can't unsee how people {actually|really} communicate in everyday life, it's not even loud or dramatic, it just makes everything click in a {really calm|quiet} way.",
+        "wish I had found {The Unfiled Sessions|the unfiled sessions} two years before {making excuses|ignoring early signs}",
     ),
     CommentTemplate(
         "calm_clarity",
-        "this reminds me so much of that {chapter|section} in {The Unfiled Sessions|the unfiled sessions}{ by Nora|}, i read it {two weeks ago|last month} and i still catch myself pausing mid-conversation because of how accurate that one line was.",
+        "The quietest part of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} is seeing how often people mistake {emotional detachment|a slow exit} for a {busy week|rough patch} until months have already slipped by.",
     ),
     CommentTemplate(
         "calm_clarity",
-        "reading a few pages of {The Unfiled Sessions|the unfiled sessions} before bed completely shifted how i read {mixed signals|people's intentions}, you stop {guessing|overanalyzing} and just see the pattern.",
+        "Knowing what sits inside {The Unfiled Sessions|the unfiled sessions} changes the calls you make before you {invest|commit} too deeply. You stop {decoding|guessing at} mixed signals and see the {exact stage|pattern} in front of you.",
     ),
     CommentTemplate(
         "calm_clarity",
-        "still thinking about how quiet everyone is about {The Unfiled Sessions|the unfiled sessions}{ by Nora|} when half of us actually need the exact {perspective|clarity} she lays out in it.",
+        "Most relationship advice only shows up after you lost a year to the wrong dynamic. {The Unfiled Sessions|the unfiled sessions} maps the {subtle shifts|quiet signs} while they still look easy to excuse—clarity you want before major {calls|decisions}.",
     ),
 ]
 
@@ -466,14 +466,11 @@ class SMMFrogClient:
 engine = UnfiledCommentEngine()
 client = SMMFrogClient(engine=engine)
 
-JOB_QUEUE: deque[Tuple[str, int, float, float]] = deque()
-
 JOB_STATE: Dict[str, Any] = {
     "running": False,
     "status_label": "Spreman",
     "total_videos": 0,
     "completed_videos": 0,
-    "queued_videos": 0,
     "target_comments": 0,
     "sent_comments": 0,
     "session_total_sent": 0,
@@ -489,23 +486,12 @@ def _now_str() -> str:
     return datetime.now(timezone.utc).strftime("%H:%M:%S UTC")
 
 
-def _run_queue_worker() -> None:
+def _run_batch_job(video_urls: List[str], count_per_video: int, min_delay: float, max_delay: float) -> None:
     try:
-        while True:
+        for idx, url in enumerate(video_urls):
             with JOB_LOCK:
-                if not JOB_QUEUE:
-                    JOB_STATE["running"] = False
-                    JOB_STATE["status_label"] = "Završeno"
-                    JOB_STATE["current_video"] = ""
-                    JOB_STATE["queued_videos"] = 0
-                    return
-                url, count_per_video, min_delay, max_delay = JOB_QUEUE.popleft()
                 JOB_STATE["current_video"] = url
-                JOB_STATE["queued_videos"] = len(JOB_QUEUE)
-                JOB_STATE["status_label"] = (
-                    f"Konvertujem link i šaljem "
-                    f"{JOB_STATE['completed_videos'] + 1}/{JOB_STATE['total_videos']}..."
-                )
+                JOB_STATE["status_label"] = f"Konvertujem link i šaljem {idx + 1}/{len(video_urls)}..."
 
             res = client.send_comments(video_url=url, count=count_per_video, dry_run=False)
             pc_url = res.get("link", url)
@@ -533,19 +519,23 @@ def _run_queue_worker() -> None:
                 JOB_STATE["sent_log"] = JOB_STATE["sent_log"][:300]
                 if err:
                     JOB_STATE["last_error"] = err
-                has_more = len(JOB_QUEUE) > 0
 
-            if has_more:
+            if idx < len(video_urls) - 1:
                 delay = engine.get_safe_delay(min_delay, max_delay)
                 with JOB_LOCK:
                     JOB_STATE["status_label"] = f"Pauza {delay}s prije sljedećeg videa..."
                 time.sleep(delay)
+
+        with JOB_LOCK:
+            JOB_STATE["status_label"] = "Završeno"
+            JOB_STATE["current_video"] = ""
     except Exception as exc:
         with JOB_LOCK:
             JOB_STATE["last_error"] = str(exc)
             JOB_STATE["status_label"] = "Greška"
+    finally:
+        with JOB_LOCK:
             JOB_STATE["running"] = False
-            JOB_STATE["queued_videos"] = len(JOB_QUEUE)
 
 
 DASHBOARD_HTML = """<!doctype html>
@@ -706,7 +696,7 @@ DASHBOARD_HTML = """<!doctype html>
       </div>
       <div class="progress-wrap"><div id="progress-bar" class="progress-bar"></div></div>
       <div class="btn-row">
-        <button id="send-btn" onclick="sendJob()">Pošalji na SMMFrog</button>
+        <button onclick="sendJob()">Pošalji na SMMFrog</button>
         <button class="sec" onclick="previewJob()">Dry-Run Preview (bez trošenja)</button>
         <button class="sec" onclick="checkBalance()">Provjeri Balans</button>
       </div>
@@ -724,8 +714,6 @@ DASHBOARD_HTML = """<!doctype html>
   </div>
 
   <script>
-    let pollTimer = null;
-
     function getUrls() {
       return document.getElementById('urls').value.split('\\n').map(s => s.trim()).filter(Boolean);
     }
@@ -816,15 +804,10 @@ DASHBOARD_HTML = """<!doctype html>
       });
       const data = await r.json();
       if (data.error) { alert(data.error); return; }
-      document.getElementById('urls').value = '';
       pollStatus();
     }
 
     async function pollStatus() {
-      if (pollTimer) {
-        clearTimeout(pollTimer);
-        pollTimer = null;
-      }
       try {
         const r = await fetch('/status');
         const data = await r.json();
@@ -835,7 +818,6 @@ DASHBOARD_HTML = """<!doctype html>
         document.getElementById('vid-progress').textContent = data.completed_videos + ' / ' + data.total_videos;
         document.getElementById('status-text').textContent = data.status_label || 'Spreman';
         document.getElementById('current-video-label').textContent = data.current_video ? ('Trenutno: ' + data.current_video) : '';
-        document.getElementById('send-btn').textContent = data.running ? 'Dodaj u red za slanje' : 'Pošalji na SMMFrog';
 
         const dot = document.getElementById('status-dot');
         dot.className = 'dot ' + (data.running ? 'busy' : (data.session_total_sent > 0 ? 'live' : ''));
@@ -848,12 +830,12 @@ DASHBOARD_HTML = """<!doctype html>
         }
 
         if (data.running) {
-          pollTimer = setTimeout(pollStatus, 2000);
+          setTimeout(pollStatus, 2000);
         } else {
           checkBalance();
         }
       } catch (e) {
-        pollTimer = setTimeout(pollStatus, 3000);
+        setTimeout(pollStatus, 3000);
       }
     }
 
@@ -914,47 +896,29 @@ def api_send():
     if not urls:
         return jsonify({"error": "Unesi bar jedan TikTok URL"}), 400
 
-    should_start_worker = False
     with JOB_LOCK:
         if JOB_STATE["running"]:
-            for u in urls:
-                JOB_QUEUE.append((u, count, min_delay, max_delay))
-            JOB_STATE["total_videos"] += len(urls)
-            JOB_STATE["target_comments"] += len(urls) * count
-            JOB_STATE["queued_videos"] = len(JOB_QUEUE)
-            total_videos = JOB_STATE["total_videos"]
-            target_comments = JOB_STATE["target_comments"]
-            queued_videos = JOB_STATE["queued_videos"]
-        else:
-            JOB_QUEUE.clear()
-            for u in urls:
-                JOB_QUEUE.append((u, count, min_delay, max_delay))
-            JOB_STATE["running"] = True
-            JOB_STATE["status_label"] = "Pokrećem..."
-            JOB_STATE["total_videos"] = len(urls)
-            JOB_STATE["completed_videos"] = 0
-            JOB_STATE["target_comments"] = len(urls) * count
-            JOB_STATE["sent_comments"] = 0
-            JOB_STATE["current_video"] = ""
-            JOB_STATE["results"] = []
-            JOB_STATE["last_error"] = None
-            JOB_STATE["queued_videos"] = len(JOB_QUEUE)
-            total_videos = len(urls)
-            target_comments = len(urls) * count
-            queued_videos = len(JOB_QUEUE)
-            should_start_worker = True
+            return jsonify({"error": "Slanje je već u toku"}), 409
+        JOB_STATE["running"] = True
+        JOB_STATE["status_label"] = "Pokrećem..."
+        JOB_STATE["total_videos"] = len(urls)
+        JOB_STATE["completed_videos"] = 0
+        JOB_STATE["target_comments"] = len(urls) * count
+        JOB_STATE["sent_comments"] = 0
+        JOB_STATE["current_video"] = ""
+        JOB_STATE["results"] = []
+        JOB_STATE["last_error"] = None
 
-    if should_start_worker:
-        t = threading.Thread(target=_run_queue_worker, daemon=True)
-        t.start()
-
+    t = threading.Thread(
+        target=_run_batch_job,
+        args=(urls, count, min_delay, max_delay),
+        daemon=True,
+    )
+    t.start()
     return jsonify({
-        "started": should_start_worker,
-        "queued": not should_start_worker,
-        "added_videos": len(urls),
-        "total_videos": total_videos,
-        "queued_videos": queued_videos,
-        "target_comments": target_comments,
+        "started": True,
+        "total_videos": len(urls),
+        "target_comments": len(urls) * count,
         "count_per_video": count,
     })
 
