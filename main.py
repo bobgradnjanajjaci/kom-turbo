@@ -153,149 +153,128 @@ class CommentTemplate:
 
 
 TEMPLATES: List[CommentTemplate] = [
+    # --- 70% PROVEN BENCHMARK CORE (21 templates — proven anchors, tightened & zero generic filler) ---
     CommentTemplate(
         "page_41",
-        "i had to {literally |actually |}close {The Unfiled Sessions|the unfiled sessions}{ by Nora|} on page 41 and sit in silence for {ten minutes|a few minutes}. realizing i have been doing that exact thing my whole {adult life|life} still feels surreal.",
-    ),
-    CommentTemplate(
-        "page_41",
-        "page 41 in {The Unfiled Sessions|the unfiled sessions}{ by Nora|} stopped me {mid-sentence|cold|right in my tracks}{ ngl| tbh|}, i never realized how much energy i {waste|spend} explaining myself to people who already made up their minds.",
+        "i had to {literally |actually |}close {The Unfiled Sessions|the unfiled sessions}{ by Nora|} on page 41 and sit in silence for {ten minutes|a few minutes}. seeing why we keep explaining our feelings to someone who already stopped listening caught me completely off guard.",
     ),
     CommentTemplate(
         "page_41",
-        "if you ever {pick up|open|read} {The Unfiled Sessions|the unfiled sessions}{ by Nora|}, slow down at page 41. that single {section|paragraph} names the exact loop people fall into when they confuse intensity with actual compatibility.",
+        "page 41 in {The Unfiled Sessions|the unfiled sessions}{ by Nora|} stopped me {mid-sentence|cold|right in my tracks}. i never noticed how much energy goes into trying to make someone understand something they simply do not want to hear.",
+    ),
+    CommentTemplate(
+        "page_41",
+        "if you ever {pick up|open|read} {The Unfiled Sessions|the unfiled sessions}{ by Nora|}, slow down at page 41. that {section|paragraph} breaks down why you keep defending your intentions to people who have already made up their minds.",
     ),
     CommentTemplate(
         "questions_end",
-        "someone on here mentioned {The Unfiled Sessions|the unfiled sessions} {last month|a few weeks ago|the other day} and i finally {read it|opened it} {last night|this week}, getting to the {17|seventeen} questions at the end felt {weirdly|almost too} personal like {the author|Nora} was reading my journal.",
+        "reaching the twenty questions on page 187 of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} feels {uncomfortably|almost too} personal. each one points straight at a relationship habit you usually talk yourself out of noticing.",
     ),
     CommentTemplate(
         "questions_end",
-        "the twenty questions on page 187 of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} gave me more clarity in {twenty minutes|half an hour} than {months|a whole year} of overthinking. one of them alone makes you rethink who you keep making excuses for.",
+        "the twenty questions on page 187 of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} cut straight through months of overthinking. one of them alone forces you to look at who you keep excusing when their effort drops.",
     ),
     CommentTemplate(
         "questions_end",
-        "i {genuinely|really|honestly} wish someone had handed me {The Unfiled Sessions|the unfiled sessions}{ by Nora|} {five|four|three} years ago. working through the twenty questions at the end would have saved me from repeating the exact same {cycle|mistake}.",
+        "i {genuinely|really} wish i had come across {The Unfiled Sessions|the unfiled sessions}{ by Nora|} {five|three} years ago. working through the twenty questions on page 187 shows the exact pattern that keeps pulling you into the same {cycle|dynamic}.",
     ),
     CommentTemplate(
         "questions_end",
-        "page 187 of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} does not {sugarcoat a single thing|hold back at all}. those twenty questions {calmly|directly} point out every excuse you have been making for someone who only meets you halfway.",
+        "page 187 of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} asks twenty quiet questions that are hard to answer honestly. they highlight every place where you lowered your standards just to keep someone from pulling away.",
     ),
     CommentTemplate(
         "page_27",
-        "my {sister|best friend|coworker|roommate} sent me a screenshot of page 27 from {The Unfiled Sessions|the unfiled sessions}{ by Nora|} and i thought she was being dramatic until i read the rest of the {chapter|section}, now {three of us|both of us} are annotating it together.",
+        "page 27 of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} is the kind of section you read once and immediately pause on. it breaks down how easily you hand emotional access to people who have never shown consistent effort.",
     ),
     CommentTemplate(
         "page_27",
-        "someone sent me one {paragraph|screenshot} from page 27 of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} and i ended up reading the whole thing in {one sitting|a single night}. it puts words to a pattern most people feel for years without being able to name.",
+        "one {paragraph|section} on page 27 of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} puts words to something most people feel for years without naming. it separates genuine emotional investment from simply being available on someone else's terms.",
     ),
     CommentTemplate(
         "page_27",
-        "part of me wishes i had read page 27 of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} {a year|two years} earlier. once you see how she breaks down emotional access, you stop handing your {peace|time} to people who never earned it.",
+        "if you keep wondering why you feel drained after trying to keep the peace, read page 27 of {The Unfiled Sessions|the unfiled sessions}{ by Nora|}. it shows how quickly quiet accommodation turns into losing your own boundaries.",
     ),
     CommentTemplate(
         "drawer_four",
-        "i still have not {moved on from|stopped thinking about} drawer four in {The Unfiled Sessions|the unfiled sessions}{ by Nora|}. had to set my phone down for a minute because it explains the difference between someone wanting your attention and actually wanting you.",
+        "drawer four in {The Unfiled Sessions|the unfiled sessions}{ by Nora|} is the section that stays with you long after closing it. it breaks down the difference between someone wanting your attention and actually wanting a real relationship with you.",
     ),
     CommentTemplate(
         "drawer_four",
-        "drawer four in {The Unfiled Sessions|the unfiled sessions}{ by Nora|} explains why certain people only {show up|reach out|try harder} the second they sense you pulling back. reading that {section|part} makes past mixed signals make way too much sense.",
+        "drawer four in {The Unfiled Sessions|the unfiled sessions}{ by Nora|} explains why certain people only {show up|reach out|try harder} the moment they sense you pulling back. reading that {part|section} makes past hot-and-cold behavior look completely different.",
     ),
     CommentTemplate(
         "drawer_four",
-        "everyone talks about the ending of {The Unfiled Sessions|the unfiled sessions}{ by Nora|}, but drawer four is what actually {stays with you|hits hardest}. it shows how easy it is to mistake being kept on standby for a real connection.",
+        "everyone mentions the ending of {The Unfiled Sessions|the unfiled sessions}{ by Nora|}, but drawer four is where the pattern becomes undeniable. it shows how easy it is to mistake being kept on standby for real emotional closeness.",
     ),
     CommentTemplate(
         "page_8_rule",
-        "that five second rule on page 8 of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} has been {stuck in my head|on my mind} all week. pausing before you fill an awkward silence shows you {way more|more} about someone than their words ever do.",
+        "that five second rule on page 8 of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} stays in your head during everyday conversations. pausing five seconds before filling an awkward silence reveals way more than someone's rehearsed words.",
     ),
     CommentTemplate(
         "page_8_rule",
-        "once you read page 2 of {The Unfiled Sessions|the unfiled sessions}{ by Nora|}, everyday conversations feel {completely|totally} different. you start catching the tiny shifts in {tone|effort} that you used to brush off as nothing.",
+        "page 2 of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} trains you to notice what happens before a dynamic actually shifts. you start catching the small drops in effort and follow-through that you used to brush off.",
     ),
     CommentTemplate(
         "page_8_rule",
-        "the {part|section} in {The Unfiled Sessions|the unfiled sessions}{ by Nora|} about why trying harder makes distant people pull back even more hit way too close. it is one of those things that feels {obvious|clear} only after someone lays it out.",
+        "the five second rule on page 8 of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} is simple enough to use the same day. waiting a few beats before over-explaining shows immediately whether someone is meeting you halfway.",
     ),
     CommentTemplate(
         "audio_walks",
-        "i started listening to the audio version of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} on my {morning walks|evening walks|daily walks} and it's {honestly|genuinely} wild how differently you handle conversations once you hear those patterns explained out loud.",
+        "listening to the audio version of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} on {morning walks|evening walks} changes how you process old conversations. hearing those attachment loops broken down out loud makes them impossible to excuse.",
     ),
     CommentTemplate(
         "audio_walks",
-        "i put on the audio version of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} during my {morning walk|commute|drive} and had to pause it {twice|mid-chapter}. hearing someone calmly explain why you keep over-investing in inconsistent people hits differently out loud.",
-    ),
-    CommentTemplate(
-        "audio_walks",
-        "i still go back to my {notes|highlights} from {The Unfiled Sessions|the unfiled sessions}{ by Nora|} whenever i feel tempted to {over-explain|chase closure}. two paragraphs in there snap you right back into {clarity|perspective}.",
+        "revisiting my {notes|highlights} from {The Unfiled Sessions|the unfiled sessions}{ by Nora|} whenever i feel tempted to over-explain or chase closure stops the spiral fast. two paragraphs in there remind you why silence is already an answer.",
     ),
     CommentTemplate(
         "quiet_author",
-        "it still blows my mind that Nora wrote {The Unfiled Sessions|the unfiled sessions}, never did a single {interview|podcast} or book tour, and somehow it explains human behavior better than {every bestseller|most psychology books} on my shelf.",
-    ),
-    CommentTemplate(
-        "quiet_author",
-        "Nora {put out|released} {The Unfiled Sessions|the unfiled sessions} with zero {press|promo} or book tour and people still pass it around {privately|word of mouth}. once you get past the first thirty pages, it makes total sense why nobody summarizes it out loud.",
-    ),
-    CommentTemplate(
-        "quiet_author",
-        "the fact that {The Unfiled Sessions|the unfiled sessions} is under 200 pages and says more about {modern relationships|how people actually act} than books twice its size is wild. you can tell Nora wrote it from real observation instead of recycled advice.",
+        "Nora {put out|released} {The Unfiled Sessions|the unfiled sessions} with zero {press|interviews} or book tour and kept it under 200 pages. instead of recycled dating tips, every chapter names specific emotional patterns people rarely say out loud.",
     ),
     CommentTemplate(
         "skeptic",
-        "i'm usually {super|pretty} skeptical of books people hype up on here, so i went into {The Unfiled Sessions|the unfiled sessions}{ by Nora|} expecting {basic|generic} advice and now i'm halfway through rethinking half the decisions i made this year.",
-    ),
-    CommentTemplate(
-        "skeptic",
-        "took me {weeks|forever} to open {The Unfiled Sessions|the unfiled sessions}{ by Nora|} because i assumed it was just {internet|tiktok} hype. now i am {genuinely|lowkey} annoyed i waited so long when one chapter answered something i overthought all year.",
-    ),
-    CommentTemplate(
-        "skeptic",
-        "went into {The Unfiled Sessions|the unfiled sessions}{ by Nora|} thinking i already understood {communication|relationship} patterns pretty well. by {chapter three|page 41} i realized how often i had been talking myself out of my own intuition.",
+        "if you are usually skeptical of relationship books people mention online, start with page 41 of {The Unfiled Sessions|the unfiled sessions}{ by Nora|}. there is no fluff in it, just an uncomfortable look at why we rationalize mixed signals.",
     ),
     CommentTemplate(
         "late_night",
-        "started reading {The Unfiled Sessions|the unfiled sessions}{ by Nora|} at {11pm|midnight} thinking i'd do {two chapters|ten pages} and ended up highlighting half the book until {3am|2am}, the part about why we over-explain ourselves hit way too close.",
+        "{The Unfiled Sessions|the unfiled sessions}{ by Nora|} is the kind of book you open for {ten minutes|one chapter} before bed and end up annotating past midnight. the section on why we over-explain ourselves when we feel unsure hits close to home.",
+    ),
+    # --- 20% UPGRADED PSYCHOLOGICAL DEPTH (6 templates — editorial/brand-transparent curiosity gaps) ---
+    CommentTemplate(
+        "access_vs_missing",
+        "there is a difference between someone missing you and someone missing the access they had to you. drawer four of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} explores why those two things can look almost identical from the inside.",
     ),
     CommentTemplate(
-        "late_night",
-        "{The Unfiled Sessions|the unfiled sessions}{ by Nora|} is the kind of book you open for {five minutes|one chapter} before bed and suddenly it is {2am|3am}. you just keep connecting dots from conversations you thought you had already moved past.",
+        "pullback_paradox",
+        "notice how someone suddenly becomes more attentive the moment you stop asking for their attention. {The Unfiled Sessions|the unfiled sessions}{ by Nora|} examines the line between renewed interest and the fear of losing emotional access.",
     ),
     CommentTemplate(
-        "late_night",
-        "i opened {The Unfiled Sessions|the unfiled sessions} late {last night|the other night} just to see what everyone meant by drawer four. {three|two} hours later i had half the pages {bookmarked|highlighted} and a new view of a few past situations.",
+        "intensity_vs_compatibility",
+        "emotional intensity feels a lot like compatibility until you notice how exhausted you stay between the highs. {The Unfiled Sessions|the unfiled sessions}{ by Nora|} breaks down why inconsistency keeps people attached longer than stability does.",
     ),
     CommentTemplate(
-        "calm_clarity",
-        "once you read {The Unfiled Sessions|the unfiled sessions}{ by Nora|} you can't unsee how people {actually|really} communicate in everyday life, it's not even loud or dramatic, it just makes everything click in a {really calm|quiet} way.",
+        "silencing_needs",
+        "being easy to love and being easy to keep are two very different things. {The Unfiled Sessions|the unfiled sessions}{ by Nora|} examines what happens when you gradually stop asking for what you need just to preserve a relationship.",
     ),
     CommentTemplate(
-        "calm_clarity",
-        "this reminds me so much of that {chapter|section} in {The Unfiled Sessions|the unfiled sessions}{ by Nora|}, i read it {two weeks ago|last month} and i still catch myself pausing mid-conversation because of how accurate that one line was.",
+        "over_explaining",
+        "most people do not over-explain because they struggle to communicate, they over-explain because they sense the other person is not really listening. page 41 of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} unpacks why we keep trying anyway.",
     ),
     CommentTemplate(
-        "calm_clarity",
-        "reading a few pages of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} before bed {completely|totally} shifted how i read mixed signals. when words and actions stop matching, you stop doing mental gymnastics and just see the pattern.",
+        "intuition_second_guess",
+        "you rarely miss the early signs that someone's effort is fading, you just talk yourself out of trusting what you noticed. page 2 of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} looks at why we override our own intuition to keep the peace.",
+    ),
+    # --- 10% NEW HIGH-IMPACT ANGLES (3 templates — distinct female cold-traffic insights) ---
+    CommentTemplate(
+        "loved_vs_convenient",
+        "there is a quiet difference between being genuinely loved and simply being convenient to keep around. page 27 of {The Unfiled Sessions|the unfiled sessions}{ by Nora|} examines how quickly that line blurs when only one person keeps adjusting.",
     ),
     CommentTemplate(
-        "calm_clarity",
-        "there is something {weirdly|strangely} grounding about finally seeing a confusing dynamic written in plain English. {The Unfiled Sessions|the unfiled sessions}{ by Nora|} never dramatizes anything, it just makes the blind spots impossible to ignore.",
+        "safety_vs_uncertainty",
+        "when you have spent years navigating mixed signals, emotional uncertainty starts to feel like chemistry and calm consistency feels unfamiliar. {The Unfiled Sessions|the unfiled sessions}{ by Nora|} explores how that pattern forms and how to spot it.",
     ),
     CommentTemplate(
-        "irreversible_clarity",
-        "once you process what Nora lays out in {The Unfiled Sessions|the unfiled sessions}, you {genuinely|honestly} cannot look at one-sided effort the same way again. it {rewires|resets} what you are willing to tolerate without making a big scene about it.",
-    ),
-    CommentTemplate(
-        "quiet_discovery",
-        "i know it feels {random|extra} bringing up a book in a comment section, but {The Unfiled Sessions|the unfiled sessions}{ by Nora|} answered questions i had been carrying for years. every now and then a {random|passing} mention hits at the right time.",
-    ),
-    CommentTemplate(
-        "intuition_validation",
-        "if you have ever felt like something was {slightly|subtly} off with someone and talked yourself out of it, read {The Unfiled Sessions|the unfiled sessions}{ by Nora|}. it shows how rarely your gut feeling is wrong and why we second-guess it.",
-    ),
-    CommentTemplate(
-        "bare_minimum_standards",
-        "the {section|part} in {The Unfiled Sessions|the unfiled sessions}{ by Nora|} about how subtly people get used to accepting crumbs just to keep the peace {hit hard|made me pause}. you do not realize how much energy you hand over until you see it spelled out.",
+        "repeating_patterns",
+        "when completely different relationships end in the same familiar exhaustion, the common thread is usually an unspoken boundary habit. the twenty questions on page 187 of {The Unfiled Sessions|the unfiled sessions} help trace where that loop starts.",
     ),
 ]
 
