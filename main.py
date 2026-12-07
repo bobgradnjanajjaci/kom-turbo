@@ -2,7 +2,7 @@
 main.py
 -------
 Railway-ready Flask + Gunicorn app (`gunicorn main:app`) for
-"The Unfiled Sessions" TikTok Comment Rotation & SMMFrog (/api/v2) Sender.
+"The Unfiled Sessions" TikTok Comment Rotation & SMMFrog (/api/v2) Sender
 """
 
 from __future__ import annotations
