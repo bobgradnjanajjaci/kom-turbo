@@ -2,7 +2,7 @@
 main.py
 -------
 Railway-ready Flask + Gunicorn app (`gunicorn main:app`) for
-"The Unfiled Sessions" TikTok Comment Rotation & SMMFrog (/api/v2) Senderr
+"The Unfiled Sessions" TikTok Comment Rotation & SMMFrog (/api/v2) Sender
 """
 
 from __future__ import annotations
@@ -117,7 +117,7 @@ BANNED_TERMS: Tuple[str, ...] = (
     "trauma",
 )
 
-ALLOWED_EXTRA_CHARS = {"’", "—", "…"}
+ALLOWED_EXTRA_CHARS = {"’", "—", "…", "ս", "υ", "Ս"}
 
 
 def validate_comment(text: str) -> Tuple[bool, str]:
@@ -337,6 +337,13 @@ def expand_spintax(pattern: str, rng: random.Random) -> str:
     return text
 
 
+def apply_special_u(text: str, rng: random.Random) -> str:
+    """Replaces U/u in Unfiled/unfiled with lookalike Unicode characters."""
+    text = re.sub(r"\bUnfiled\b", "Սnfiled", text)
+    text = re.sub(r"\bunfiled\b", lambda _: rng.choice(("ս", "υ")) + "nfiled", text)
+    return text
+
+
 class UnfiledCommentEngine:
     def __init__(
         self,
@@ -381,6 +388,7 @@ class UnfiledCommentEngine:
                     continue
 
                 rendered = expand_spintax(tpl.pattern, self.rng)
+                rendered = apply_special_u(rendered, self.rng)
 
                 if self.rng.random() < 0.25 and rendered[0].islower():
                     rendered = rendered[0].upper() + rendered[1:]
@@ -400,7 +408,7 @@ class UnfiledCommentEngine:
                 return rendered
 
             tpl = self.rng.choice(self.templates)
-            return expand_spintax(tpl.pattern, self.rng)
+            return apply_special_u(expand_spintax(tpl.pattern, self.rng), self.rng)
 
     def get_batch_for_video(self, video_id: str, count: int = 5) -> List[str]:
         return [self.next_comment(video_id=video_id) for _ in range(count)]
@@ -590,7 +598,7 @@ DASHBOARD_HTML = """<!doctype html>
       --red: #ef4444;
       --amber: #f59e0b;
     }
-- { box-sizing: border-box; }
+    * { box-sizing: border-box; }
     body {
       font-family: Inter, system-ui, -apple-system, sans-serif;
       background: var(--bg);
