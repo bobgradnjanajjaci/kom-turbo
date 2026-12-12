@@ -117,7 +117,19 @@ BANNED_TERMS: Tuple[str, ...] = (
     "trauma",
 )
 
-ALLOWED_EXTRA_CHARS = {"’", "—", "…", "ս", "υ", "Ս"}
+# Lookalike characters allowed in obfuscated book title
+ALLOWED_EXTRA_CHARS = {
+    "’", "—", "…",
+    "Ս",  # Armenian capital U
+    "ս",  # Armenian small u
+    "υ",  # Greek small upsilon
+    "е",  # Cyrillic small e
+    "і",  # Cyrillic small i
+    "о",  # Cyrillic small o
+    "ѕ",  # Cyrillic small s
+    "Ѕ",  # Cyrillic capital S
+    "һ",  # Cyrillic small h
+}
 
 
 def validate_comment(text: str) -> Tuple[bool, str]:
@@ -137,7 +149,7 @@ def validate_comment(text: str) -> Tuple[bool, str]:
         if ord(ch) >= 128 and ch not in ALLOWED_EXTRA_CHARS:
             return False, f"Contains non-ASCII / homoglyph character: {repr(ch)}"
 
-    if len(text) < 45 or len(text) > 250:
+    if len(text) < 25 or len(text) > 250:
         return False, f"Length out of safe range ({len(text)} chars)"
 
     return True, "OK"
@@ -153,6 +165,89 @@ class CommentTemplate:
 
 
 TEMPLATES: List[CommentTemplate] = [
+    # --- Short / Punchy (High pass-rate on TikTok) ---
+    CommentTemplate(
+        "short_punchy",
+        "page 41 of {The Unfiled Sessions|the unfiled sessions} {literally|actually} ruined my old excuses.",
+    ),
+    CommentTemplate(
+        "short_punchy",
+        "still thinking about drawer four in {The Unfiled Sessions|the unfiled sessions} {tbh|ngl}.",
+    ),
+    CommentTemplate(
+        "short_punchy",
+        "{The Unfiled Sessions|the unfiled sessions} changed how i read people {overnight|so fast}.",
+    ),
+    CommentTemplate(
+        "short_punchy",
+        "if you haven't read page 27 of {The Unfiled Sessions|the unfiled sessions} yet, do it {tonight|today}.",
+    ),
+    CommentTemplate(
+        "short_punchy",
+        "no book has humbled me like {The Unfiled Sessions|the unfiled sessions} did.",
+    ),
+    CommentTemplate(
+        "short_punchy",
+        "the {20|twenty} questions in {The Unfiled Sessions|the unfiled sessions} hit {way too|so} close to home.",
+    ),
+    CommentTemplate(
+        "short_punchy",
+        "read {The Unfiled Sessions|the unfiled sessions} {last week|this weekend} and my standards instantly shifted.",
+    ),
+    CommentTemplate(
+        "short_punchy",
+        "that five second rule in {The Unfiled Sessions|the unfiled sessions} is {actually|lowkey} undefeated.",
+    ),
+    CommentTemplate(
+        "short_punchy",
+        "finished {The Unfiled Sessions|the unfiled sessions} in {one night|one sitting} and just sat there quiet.",
+    ),
+    CommentTemplate(
+        "short_punchy",
+        "everyone needs to read {The Unfiled Sessions|the unfiled sessions} at least once {tbh|fr}.",
+    ),
+    CommentTemplate(
+        "short_punchy",
+        "once you read {The Unfiled Sessions|the unfiled sessions} you stop entertaining mixed signals {immediately|for good}.",
+    ),
+    CommentTemplate(
+        "short_punchy",
+        "drawer four in {The Unfiled Sessions|the unfiled sessions} should be {mandatory|required} reading.",
+    ),
+    CommentTemplate(
+        "short_punchy",
+        "just {finished|read} {The Unfiled Sessions|the unfiled sessions} and i have zero regrets.",
+    ),
+    CommentTemplate(
+        "short_punchy",
+        "this is {literally|basically} page 27 of {The Unfiled Sessions|the unfiled sessions} word for word.",
+    ),
+    CommentTemplate(
+        "short_punchy",
+        "someone put me onto {The Unfiled Sessions|the unfiled sessions} and it {actually|genuinely} lived up to the hype.",
+    ),
+    CommentTemplate(
+        "short_punchy",
+        "i wish i read {The Unfiled Sessions|the unfiled sessions} {two|three} years ago {ngl|tbh}.",
+    ),
+    CommentTemplate(
+        "short_punchy",
+        "the ending of {The Unfiled Sessions|the unfiled sessions} stays with you for {weeks|days}.",
+    ),
+    CommentTemplate(
+        "short_punchy",
+        "page 8 of {The Unfiled Sessions|the unfiled sessions} alone is worth the whole read.",
+    ),
+    CommentTemplate(
+        "short_punchy",
+        "been highlighting {The Unfiled Sessions|the unfiled sessions} all week, {way too|so} accurate.",
+    ),
+    CommentTemplate(
+        "short_punchy",
+        "this reminds me straight away of {The Unfiled Sessions|the unfiled sessions}.",
+    ),
+
+    # --- Detailed / Story Angles ---
     CommentTemplate(
         "page_41",
         "i had to {literally |actually |}close {The Unfiled Sessions|the unfiled sessions} on page 41 and just sit in silence for {ten minutes|a few minutes}. i didn't realize i've been doing that exact thing my whole {adult life|life}.",
@@ -317,9 +412,20 @@ TEMPLATES: List[CommentTemplate] = [
 
 
 # ---------------------------------------------------------------------------
-# 3. SPINTAX RENDERER & ANTI-REPETITION ROTATOR
+# 3. SPINTAX RENDERER & MULTI-CHAR TITLE OBFUSCATOR
 # ---------------------------------------------------------------------------
 _SPINTAX_RE = re.compile(r"\{([^{}]+)\}")
+_TITLE_RE = re.compile(r"\b(The Unfiled Sessions|the unfiled sessions)\b")
+
+_LOOKALIKE_MAP: Dict[str, Tuple[str, ...]] = {
+    "e": ("е",),
+    "i": ("і",),
+    "o": ("о",),
+    "s": ("ѕ",),
+    "S": ("Ѕ",),
+    "h": ("һ",),
+    "l": ("I",),
+}
 
 
 def expand_spintax(pattern: str, rng: random.Random) -> str:
@@ -337,11 +443,32 @@ def expand_spintax(pattern: str, rng: random.Random) -> str:
     return text
 
 
-def apply_special_u(text: str, rng: random.Random) -> str:
-    """Replaces U/u in Unfiled/unfiled with lookalike Unicode characters."""
-    text = re.sub(r"\bUnfiled\b", "Սnfiled", text)
-    text = re.sub(r"\bunfiled\b", lambda _: rng.choice(("ս", "υ")) + "nfiled", text)
-    return text
+def obfuscate_book_title(text: str, rng: random.Random) -> str:
+    """
+    Always replaces U -> Ս and u -> ս/υ inside the book title,
+    plus randomly swaps 2 to 4 other letters in the title with visually
+    identical lookalikes so no two comments share the same byte sequence.
+    """
+    def _mutate_title(match: re.Match[str]) -> str:
+        chars = list(match.group(0))
+        candidate_indices: List[int] = []
+
+        for idx, ch in enumerate(chars):
+            if ch == "U":
+                chars[idx] = "Ս"
+            elif ch == "u":
+                chars[idx] = rng.choice(("ս", "υ"))
+            elif ch in _LOOKALIKE_MAP:
+                candidate_indices.append(idx)
+
+        if candidate_indices:
+            swap_count = rng.randint(2, min(4, len(candidate_indices)))
+            for idx in rng.sample(candidate_indices, swap_count):
+                chars[idx] = rng.choice(_LOOKALIKE_MAP[chars[idx]])
+
+        return "".join(chars)
+
+    return _TITLE_RE.sub(_mutate_title, text)
 
 
 class UnfiledCommentEngine:
@@ -372,7 +499,21 @@ class UnfiledCommentEngine:
         self._recent_hashes.append(digest)
         self._recent_hash_set.add(digest)
 
-    def next_comment(self, video_id: Optional[str] = None, max_attempts: int = 80) -> str:
+    def _finalize(self, pattern: str) -> str:
+        rendered = expand_spintax(pattern, self.rng)
+        rendered = obfuscate_book_title(rendered, self.rng)
+
+        # Natural capitalization variation
+        if self.rng.random() < 0.30 and rendered[0].islower():
+            rendered = rendered[0].upper() + rendered[1:]
+
+        # Natural TikTok punctuation variation (sometimes drop trailing period)
+        if rendered.endswith(".") and self.rng.random() < 0.35:
+            rendered = rendered[:-1]
+
+        return rendered
+
+    def next_comment(self, video_id: Optional[str] = None, max_attempts: int = 100) -> str:
         with self._lock:
             used_angles = self._video_angles.get(video_id, set()) if video_id else set()
             total_angles = len({t.angle for t in self.templates})
@@ -387,11 +528,7 @@ class UnfiledCommentEngine:
                     self._bag.append(tpl)
                     continue
 
-                rendered = expand_spintax(tpl.pattern, self.rng)
-                rendered = apply_special_u(rendered, self.rng)
-
-                if self.rng.random() < 0.25 and rendered[0].islower():
-                    rendered = rendered[0].upper() + rendered[1:]
+                rendered = self._finalize(tpl.pattern)
 
                 ok, _ = validate_comment(rendered)
                 if not ok:
@@ -408,7 +545,7 @@ class UnfiledCommentEngine:
                 return rendered
 
             tpl = self.rng.choice(self.templates)
-            return apply_special_u(expand_spintax(tpl.pattern, self.rng), self.rng)
+            return self._finalize(tpl.pattern)
 
     def get_batch_for_video(self, video_id: str, count: int = 5) -> List[str]:
         return [self.next_comment(video_id=video_id) for _ in range(count)]
