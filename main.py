@@ -153,101 +153,118 @@ class CommentTemplate:
 
 
 TEMPLATES: List[CommentTemplate] = [
+    # --- PAGE 41 ---
     CommentTemplate(
         "page_41",
-        "i had to {literally |actually |}close {The Cold Shift Notes|the cold shift notes} on page 41 and just sit in silence for {ten minutes|a few minutes}. i didn't realize i've been doing that exact thing my whole {adult life|life}.",
+        "had to set {The Cold Shift Notes|the cold shift notes} down on page 41 and just sit there for {a few minutes|a bit}. never noticed i've been repeating that same pattern for {years|so long}.",
     ),
     CommentTemplate(
         "page_41",
-        "page 41 in {The Cold Shift Notes|the cold shift notes} stopped me {cold|mid-sentence}{ ngl| tbh|}. i never noticed how much energy i {waste|spend} explaining myself to people who already made up their minds.",
+        "page 41 of {The Cold Shift Notes|the cold shift notes} really made me pause{ ngl| tbh|}. i had no idea how much time i {lose|spend} trying to clarify myself to people who already decided.",
     ),
     CommentTemplate(
         "page_41",
-        "if you ever {read|open|pick up} {The Cold Shift Notes|the cold shift notes}, pay attention to page 41. that one {page|section} explains why we keep trying to prove our point to someone who stopped listening months ago.",
+        "if you ever {check out|pick up|read} {The Cold Shift Notes|the cold shift notes}, don't skim past page 41. that {part|section} nails why we keep defending ourselves to someone who checked out months ago.",
     ),
+
+    # --- PAGE 27 ---
     CommentTemplate(
         "page_27",
         "part of me wishes i never opened {The Cold Shift Notes|the cold shift notes} because once you read page 27, you {literally|genuinely} cannot look at relationships the same way.",
     ),
     CommentTemplate(
         "page_27",
-        "page 27 of {The Cold Shift Notes|the cold shift notes} is the kind of thing you read once, put your {phone|book} down, and rethink who even deserves access to you.",
+        "page 27 in {The Cold Shift Notes|the cold shift notes} is one of those pages you finish, lock your {phone|screen}, and start reconsidering who even gets your time.",
     ),
     CommentTemplate(
         "page_27",
-        "someone sent me one {paragraph|screenshot} from page 27 of {The Cold Shift Notes|the cold shift notes} and i ended up finishing the whole thing in {one sitting|a single night}. it is way too real.",
+        "a friend forwarded me {a few lines|a screenshot} from page 27 of {The Cold Shift Notes|the cold shift notes} and i ended up reading the whole thing {that same night|in one go}. way too accurate.",
+    ),
+
+    # --- DRAWER FOUR ---
+    CommentTemplate(
+        "drawer_four",
+        "still thinking about drawer four in {The Cold Shift Notes|the cold shift notes}. had to step away from my phone and {clear my head|take a breather} after reading that.",
     ),
     CommentTemplate(
         "drawer_four",
-        "i still haven't {gotten over|moved on from} drawer four in {The Cold Shift Notes|the cold shift notes}. had to put my phone down and {stare at the wall|take a walk} for a minute after that part.",
+        "drawer four of {The Cold Shift Notes|the cold shift notes} breaks down why certain people only {put in effort|show up|text back} the moment they sense you stepping back. hard to unsee it after that.",
     ),
     CommentTemplate(
         "drawer_four",
-        "drawer four in {The Cold Shift Notes|the cold shift notes} explains why certain people only {start trying|show up|reach out} the second they feel you pulling back. once you see it, you can't unsee it.",
+        "most people bring up the final pages of {The Cold Shift Notes|the cold shift notes}, but drawer four is the {section|part} that completely breaks your old excuses for people.",
     ),
     CommentTemplate(
         "drawer_four",
-        "everyone talks about the ending of {The Cold Shift Notes|the cold shift notes}, but drawer four is the {part|chapter} that actually ruins your old excuses for people.",
+        "drawer four in {The Cold Shift Notes|the cold shift notes} really lands because it separates someone actually missing you from just missing your availability.",
     ),
+
+    # --- QUESTIONS END ---
     CommentTemplate(
-        "drawer_four",
-        "drawer four in {The Cold Shift Notes|the cold shift notes} hits hard because it shows the difference between someone missing you and just missing having access to you.",
+        "questions_end",
+        "the {20|twenty} prompts on page 187 of {The Cold Shift Notes|the cold shift notes} felt {oddly|way too} specific. felt like {the writer|someone} had been reading my {private notes|journal} line by line.",
     ),
     CommentTemplate(
         "questions_end",
-        "the {20|twenty} questions on page 187 of {The Cold Shift Notes|the cold shift notes} felt {weirdly|almost too} personal. like {the author|someone} was reading my {notes app|journal} word for word.",
+        "going through those {20|twenty} questions in {The Cold Shift Notes|the cold shift notes} makes you see how much effort you were handing out for bare minimum. wish i came across it earlier.",
     ),
     CommentTemplate(
         "questions_end",
-        "once you go through the {20|twenty} questions in {The Cold Shift Notes|the cold shift notes}, you realize how much energy you were giving away for crumbs. wish i found it years ago.",
+        "those {20|twenty} questions on page 187 of {The Cold Shift Notes|the cold shift notes} cleared my head faster in {twenty minutes|half an hour} than {months|a full year} of spiraling.",
     ),
     CommentTemplate(
         "questions_end",
-        "page 187 of {The Cold Shift Notes|the cold shift notes} with the {20|twenty} questions did more for my head in {twenty minutes|half an hour} than {months|a whole year} of overthinking.",
+        "honestly wish someone sent me {The Cold Shift Notes|the cold shift notes} {three|four} years back. the {20|twenty} questions at the back would've kept me out of the exact same {loop|situation}.",
     ),
+
+    # --- PAGE 8 RULE ---
     CommentTemplate(
-        "questions_end",
-        "i {genuinely|really} wish someone handed me {The Cold Shift Notes|the cold shift notes} {three|five} years ago. those {20|twenty} questions at the end would've saved me from repeating the exact same {cycle|mistake}.",
+        "page_8_rule",
+        "that five second pause on page 8 of {The Cold Shift Notes|the cold shift notes} has been {running through my head|on my mind} all week. waiting a beat before replying tells you everything.",
     ),
     CommentTemplate(
         "page_8_rule",
-        "that five second rule on page 8 of {The Cold Shift Notes|the cold shift notes} has been {stuck in my head|on my mind} all week. pausing before you speak shows you everything you need to know about someone.",
+        "after reading page 2 of {The Cold Shift Notes|the cold shift notes}, you start spotting the subtle drops in people's {tone|energy} that you used to ignore. can't really go back after noticing it.",
     ),
     CommentTemplate(
         "page_8_rule",
-        "once you read page 2 of {The Cold Shift Notes|the cold shift notes}, you start catching the tiny shifts in people's {effort|tone} that you used to brush off. there's no going back.",
+        "the five second rule on page 8 of {The Cold Shift Notes|the cold shift notes} is so straightforward it's {lowkey|kind of} frustrating i didn't {realize it|notice it} on my own years ago.",
     ),
+
+    # --- AUDIO WALKS ---
     CommentTemplate(
-        "page_8_rule",
-        "the five second rule on page 8 of {The Cold Shift Notes|the cold shift notes} is so simple it's {lowkey|almost} annoying i didn't {figure it out|catch on} myself years ago.",
+        "audio_walks",
+        "been playing the audio version of {The Cold Shift Notes|the cold shift notes} on my {morning walks|evening walks|daily walks} and it's {wild|unreal} how fast you stop entertaining hot and cold energy.",
     ),
     CommentTemplate(
         "audio_walks",
-        "i listen to the audio version of {The Cold Shift Notes|the cold shift notes} on my {morning walks|evening walks|daily walks} and it's {crazy|wild} how fast you stop chasing mixed signals once you hear it out loud.",
+        "i still check my {saved lines|bookmarks} from {The Cold Shift Notes|the cold shift notes} whenever i feel like {sending a paragraph|double texting}. two sentences in there immediately ground me.",
     ),
+
+    # --- QUIET AUTHOR ---
     CommentTemplate(
-        "audio_walks",
-        "i still go back to my {highlights|notes} from {The Cold Shift Notes|the cold shift notes} whenever i'm about to {over-explain|double text}. two lines in there snap me right out of it.",
+        "quiet_author",
+        "still surprises me that {The Cold Shift Notes|the cold shift notes} came out with no {press|interviews} or promo tour and still hits harder than {most books|everything else} i've read this year.",
     ),
     CommentTemplate(
         "quiet_author",
-        "still blows my mind that {The Cold Shift Notes|the cold shift notes} dropped with zero {interviews|press} or book tour and it's better than {every bestseller|most books} on my shelf.",
+        "{The Cold Shift Notes|the cold shift notes} isn't even 200 pages and still points out every relationship pattern people spend years overanalyzing. makes sense why nobody spoils it.",
     ),
+
+    # --- SKEPTIC ---
     CommentTemplate(
-        "quiet_author",
-        "{The Cold Shift Notes|the cold shift notes} is under 200 pages and calls out every relationship loop people spend years overanalyzing. no wonder nobody summarizes it out loud.",
+        "skeptic",
+        "normally i'm {pretty|super} skeptical of books people bring up on here, so i started {The Cold Shift Notes|the cold shift notes} expecting {surface-level|generic} stuff. now i'm halfway in rethinking my whole year.",
     ),
     CommentTemplate(
         "skeptic",
-        "i'm usually {super|pretty} skeptical of books people mention on here, so i opened {The Cold Shift Notes|the cold shift notes} expecting {basic|generic} advice. now i'm halfway through rethinking half my year.",
+        "put off reading {The Cold Shift Notes|the cold shift notes} for {weeks|so long} thinking it was just {online|internet} buzz. now i'm {lowkey|genuinely} mad at myself for waiting.",
     ),
-    CommentTemplate(
-        "skeptic",
-        "took me {weeks|forever} to open {The Cold Shift Notes|the cold shift notes} bc i thought it was just {tiktok|internet} hype. now i'm {lowkey|genuinely} annoyed i didn't read it sooner.",
-    ),
+
+    # --- LATE NIGHT ---
     CommentTemplate(
         "late_night",
-        "started {The Cold Shift Notes|the cold shift notes} at {11pm|midnight} thinking i'd read {two chapters|ten pages} and stayed up highlighting until {3am|2am}. the part on why we over-explain hit way too close.",
+        "opened {The Cold Shift Notes|the cold shift notes} around {11pm|midnight} planning to read {two chapters|ten pages} and ended up up until {3am|2am} bookmarking half of it. the over-explaining part was too real.",
     ),
     CommentTemplate(
         "late_night",
@@ -255,63 +272,79 @@ TEMPLATES: List[CommentTemplate] = [
     ),
     CommentTemplate(
         "late_night",
-        "i opened {The Cold Shift Notes|the cold shift notes} {last night|the other night} just to see what everyone meant by drawer four. {three|two} hours later i had half the book {bookmarked|highlighted}.",
+        "started {The Cold Shift Notes|the cold shift notes} {last night|the other night} just to see what people meant about drawer four. {two|three} hours later i had half the pages {saved|highlighted}.",
     ),
+
+    # --- IRREVERSIBLE CLARITY ---
     CommentTemplate(
         "irreversible_clarity",
-        "{The Cold Shift Notes|the cold shift notes} really rewired something in my head that i can't undo. you stop guessing with mixed signals and just see people for who they are.",
+        "{The Cold Shift Notes|the cold shift notes} shifted something in how i read people and it doesn't really wear off. you stop decoding mixed signals and just take actions at face value.",
     ),
+
+    # --- EASY TO LOVE ---
     CommentTemplate(
         "easy_to_love",
-        "this reminds me so much of that part in {The Cold Shift Notes|the cold shift notes} about being easy to love vs being easy to keep. read it {weeks ago|last month} and still think about it.",
+        "this reminded me immediately of that section in {The Cold Shift Notes|the cold shift notes} about being easy to care for vs being easy to keep around. read it {weeks ago|last month} and it still sticks.",
     ),
+
+    # --- LOVED VS CONVENIENT ---
     CommentTemplate(
         "loved_vs_convenient",
-        "once you read {The Cold Shift Notes|the cold shift notes}, you realize being kept around because you're convenient feels nothing like actually being wanted. wish i knew that sooner.",
+        "once you get through {The Cold Shift Notes|the cold shift notes}, it clicks that being kept nearby out of convenience feels nothing like actually being chosen. wish that clicked sooner.",
     ),
+
+    # --- INTUITION ---
     CommentTemplate(
         "intuition",
-        "{The Cold Shift Notes|the cold shift notes} made me realize my gut feeling was right every single time. the {part|section} about why we talk ourselves out of what we already know is unreal.",
+        "{The Cold Shift Notes|the cold shift notes} showed me my first instinct was right almost every time. the {chapter|section} on why we talk ourselves out of what we already sense is spot on.",
+    ),
+
+    # --- GLOW UP ---
+    CommentTemplate(
+        "glow_up",
+        "if anyone is trying to level up their mindset this year, {The Cold Shift Notes|the cold shift notes} honestly deserves a spot at the top of the reading list. completely changes how you carry yourself.",
     ),
     CommentTemplate(
         "glow_up",
-        "Read, just READ girls - {The Cold Shift Notes|the cold shift notes} should be your highest priority if you want a {serious|real} glow up in every sense.",
+        "if you're in a reset phase right now, definitely look into {The Cold Shift Notes|the cold shift notes}. the way it quietly raises your {standards|boundaries} is unreal.",
     ),
     CommentTemplate(
         "glow_up",
-        "if you're in your glow up era right now, put {The Cold Shift Notes|the cold shift notes} at the top of your list. the way it shifts your {standards|energy} is unreal.",
+        "you can fix your routine and habits all day, but reading {The Cold Shift Notes|the cold shift notes} is the mental shift that actually changes how people approach you.",
     ),
+
+    # --- VIRAL BUZZ ---
     CommentTemplate(
-        "glow_up",
-        "you can do all the skincare and gym routines you want, but reading {The Cold Shift Notes|the cold shift notes} is the mental glow up that actually changes how people treat you.",
+        "viral_buzz",
+        "been seeing {The Cold Shift Notes|the cold shift notes} come up everywhere lately and it actually lives up to it. once you reach {page 41|page 27} you get why everyone mentions it.",
     ),
     CommentTemplate(
         "viral_buzz",
-        "Everyone is talking about {The Cold Shift Notes|the cold shift notes} lately and it really is THAT good. once you hit {page 41|page 27} you immediately get the hype.",
+        "kept running into {The Cold Shift Notes|the cold shift notes} on my feed and finally {picked it up|started it}. not even exaggerating, it's genuinely that good.",
     ),
+
+    # --- LETTING GO ---
     CommentTemplate(
-        "viral_buzz",
-        "kept seeing {The Cold Shift Notes|the cold shift notes} everywhere lately and finally {caved|opened it}. not even exaggerating, it really is THAT good.",
+        "letting_go",
+        "if you're having a hard time letting go of someone you still care for, {The Cold Shift Notes|the cold shift notes} is honestly worth a read. such a {grounded|clear} take on moving forward.",
     ),
     CommentTemplate(
         "letting_go",
-        "If you're struggling to let go of someone you still love, {The Cold Shift Notes|the cold shift notes} is honestly worth reading. such a {real|powerful} perspective on moving on.",
+        "anyone trying to detach from someone they still have feelings for should check out {The Cold Shift Notes|the cold shift notes}. makes stepping back feel {a lot|so much} lighter.",
     ),
     CommentTemplate(
         "letting_go",
-        "if you're stuck trying to detach from someone you still care about, read {The Cold Shift Notes|the cold shift notes}. it makes moving on feel {ten times|so much} lighter.",
+        "trying to walk away from someone who still has your attention is rough, and {The Cold Shift Notes|the cold shift notes} somehow says the exact thing you need to hear.",
     ),
+
+    # --- MATURING ENERGY ---
     CommentTemplate(
-        "letting_go",
-        "trying to let go of someone who still has a hold on you is brutal, and {The Cold Shift Notes|the cold shift notes} honestly hits right where you need it.",
+        "maturing_energy",
+        "you start noticing that the women with that {calm, grounded|effortless, unbothered} energy have all read something like {The Cold Shift Notes|the cold shift notes} at some point.",
     ),
     CommentTemplate(
         "maturing_energy",
-        "Maturing is realizing that every girl with that {calm, magnetic|irresistible and successful} energy has read {The Cold Shift Notes|the cold shift notes} at least once in her life.",
-    ),
-    CommentTemplate(
-        "maturing_energy",
-        "maturing is realizing the girls who never chase, never beg, and always protect their peace all read {The Cold Shift Notes|the cold shift notes} at some point.",
+        "funny how the people who never over-pursue and always protect their peace all seem to have read {The Cold Shift Notes|the cold shift notes} at least once.",
     ),
 ]
 
